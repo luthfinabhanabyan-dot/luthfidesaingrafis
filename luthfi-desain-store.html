@@ -1,0 +1,637 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Luthfi Desain Store</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Luthfi Desain Store menyediakan jasa desain grafis kreatif dan profesional: desain poster, banner, ID card, logo, stiker, label, dan thumbnail. Pesan mudah lewat WhatsApp.">
+<meta name="keywords" content="jasa desain grafis, desain poster, desain banner, desain logo, desain ID card, desain stiker, desain label, desain thumbnail, Luthfi Desain Store">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1a6bff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luthfi Desain Store">
+<meta property="og:description" content="Solusi kreatif untuk semua kebutuhan desain grafis Anda. Poster, banner, logo, ID card, stiker, label, dan thumbnail.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Luthfi Desain Store","description":"Jasa desain grafis kreatif dan profesional untuk kebutuhan personal, bisnis, promosi, dan branding.","telephone":"+62 831-1652-9166","areaServed":"ID","hasOfferCatalog":{"@type":"OfferCatalog","name":"Layanan Desain Grafis","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Poster"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Banner"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain ID Card"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Logo"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Stiker"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Label"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Desain Thumbnail"}}]}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout: single-page studio site. Sticky nav, split hero with a collage of designs, service grid, masonry portfolio with lightbox, about + order steps, deep-navy contact band. */
+:root{
+  --bg:#ffffff; --soft:#eef4ff; --ink:#0a1a3a; --muted:#4b5d80;
+  --brand:#1a6bff; --navy:#0a2a6b; --line:#d9e4f8; --card:#ffffff;
+  --btn:#1a6bff; --btn-h:#0f56d6; --link:#1257e0; --wa:#0f7d41;
+  --band:#0a2a6b; --hero-a:#e3eeff; --hero-b:#ffffff;
+  --shadow:0 14px 32px -14px rgba(10,42,107,.35);
+  --display:'Sora','Plus Jakarta Sans',system-ui,sans-serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#07112a; --soft:#0c1a3c; --ink:#e9f0ff; --muted:#a3b4d6;
+    --brand:#5b9bff; --line:#1b2f5e; --card:#0e1d42; --link:#7db0ff;
+    --band:#0b2561; --hero-a:#0c1f4d; --hero-b:#07112a;
+    --shadow:0 14px 32px -14px rgba(0,0,0,.7); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#07112a; --soft:#0c1a3c; --ink:#e9f0ff; --muted:#a3b4d6;
+  --brand:#5b9bff; --line:#1b2f5e; --card:#0e1d42; --link:#7db0ff;
+  --band:#0b2561; --hero-a:#0c1f4d; --hero-b:#07112a;
+  --shadow:0 14px 32px -14px rgba(0,0,0,.7); color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+img,svg{max-width:100%}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Header */
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.05em;min-width:0}
+.mark{flex:none;width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--navy));display:grid;place-items:center;color:#fff;font-size:19px;font-weight:800}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{padding:8px 13px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;place-items:center}
+.menu-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+@media (max-width:900px){
+  .menu-btn{display:grid}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;border-radius:12px}
+}
+@media (max-width:520px){.hdr-cta{display:none}}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;border:1.5px solid transparent;font:700 15px/1.2 var(--body);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--btn);color:#fff}
+.btn-primary:hover{background:var(--btn-h);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--link)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{box-shadow:var(--shadow)}
+.btn-light{background:#fff;color:#0a2a6b}
+.btn-sm{padding:10px 16px;font-size:14px}
+
+/* Hero */
+.hero{background:linear-gradient(165deg,var(--hero-a),var(--hero-b) 72%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-block:64px 72px}
+@media (max-width:920px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-block:40px 52px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:block}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.8vw,3.45rem);line-height:1.12;letter-spacing:-.02em;margin:20px 0 18px;text-wrap:balance}
+h1 span{color:var(--brand)}
+.lead{font-size:clamp(1rem,1.5vw,1.125rem);color:var(--muted);max-width:56ch;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted);font-size:14.5px;font-weight:600}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts svg{width:18px;height:18px;stroke:var(--brand);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+.collage{position:relative;width:100%;max-width:500px;aspect-ratio:1/1;margin-inline:auto}
+.collage .c{position:absolute;border-radius:16px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:4px solid #fff}
+.collage .c svg{display:block;width:100%;height:100%}
+.c1{left:1%;top:4%;width:47%;aspect-ratio:3/4;transform:rotate(-4deg)}
+.c2{right:2%;top:2%;width:34%;aspect-ratio:1/1;transform:rotate(5deg)}
+.c3{right:0;bottom:7%;width:64%;aspect-ratio:16/9;transform:rotate(-2deg)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);z-index:0}
+.b1{width:60%;aspect-ratio:1;left:20%;top:18%;background:radial-gradient(circle,rgba(26,107,255,.22),transparent 70%)}
+.collage .c{z-index:1}
+
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.c1{animation:rise .8s .15s both,bob 7s 1s ease-in-out infinite}
+.c2{animation:rise .8s .3s both,bob 8s 1.4s ease-in-out infinite}
+.c3{animation:rise .8s .45s both,bob 9s .6s ease-in-out infinite}
+
+/* Sections */
+.sec{padding-block:76px;scroll-margin-top:68px}
+@media (max-width:640px){.sec{padding-block:56px}}
+.sec.soft{background:var(--soft)}
+.sec-head{max-width:660px;margin-bottom:38px}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--link)}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.65rem,3.3vw,2.35rem);line-height:1.2;letter-spacing:-.01em;margin:10px 0 12px;text-wrap:balance}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0;transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.ico{flex:none;width:50px;height:50px;border-radius:15px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.ico svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-family:var(--display);font-size:1.12rem;margin:4px 0 0}
+.svc p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.svc .more{color:var(--link);font-weight:700;font-size:14px;text-decoration:none}
+.svc .more:hover{text-decoration:underline}
+.svc.cta{background:linear-gradient(150deg,var(--btn),var(--navy));border-color:transparent;color:#fff}
+.svc.cta p{color:#d3e2ff}
+.svc.cta .ico{background:rgba(255,255,255,.16);color:#fff}
+.svc.cta:hover{border-color:transparent}
+
+/* Portfolio */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px/1 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--btn);border-color:var(--btn);color:#fff}
+.count{color:var(--muted);font-size:14px;margin:0 0 22px}
+.masonry{columns:3 260px;column-gap:20px}
+.item{display:block;width:100%;margin:0 0 20px;padding:0;text-align:left;break-inside:avoid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);color:inherit;font:inherit;cursor:zoom-in;transition:transform .25s,box-shadow .25s,border-color .25s}
+.item:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.item .art{display:block;width:100%;background:var(--soft)}
+.item .art svg{display:block;width:100%;height:100%}
+.item .cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}
+.item .cap b{font-size:14px;font-weight:700;min-width:0}
+.item .tag{flex:none;font-size:12px;font-weight:700;color:var(--link);background:var(--soft);padding:3px 10px;border-radius:999px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr;gap:44px}}
+.about p{color:var(--muted);margin:0 0 16px}
+.vals{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+@media (max-width:520px){.vals{grid-template-columns:1fr}}
+.val{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px}
+.val .ico{width:42px;height:42px;border-radius:12px;background:var(--card)}
+.val .ico svg{width:22px;height:22px}
+.val h3{font-family:var(--display);font-size:1rem;margin:12px 0 4px}
+.val p{margin:0;font-size:14.5px}
+.order{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.order h3{font-family:var(--display);font-size:1.3rem;margin:0 0 6px}
+.order>p{margin:0 0 22px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:12px;background:var(--btn);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:800}
+.steps b{display:block;font-size:15.5px}
+.steps span{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+
+/* Contact */
+.contact{background:var(--band);color:#fff}
+.contact .kicker{color:#9cc2ff}
+.contact h2{color:#fff}
+.contact .sec-head p{color:#c6d8fb}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:900px){.c-grid{grid-template-columns:1fr}}
+.c-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px;display:grid;gap:18px;align-content:start;min-width:0}
+.c-row{display:flex;gap:14px;align-items:center;min-width:0}
+.c-row .ico{background:rgba(255,255,255,.13);color:#fff}
+.c-row div{min-width:0}
+.c-row small{display:block;color:#b8cdf5;font-size:13px;line-height:1.4}
+.c-row b{display:block;font-size:1.05rem;overflow-wrap:anywhere}
+.c-row a{color:#fff}
+.c-actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-line:hover{border-color:#fff}
+.form{background:var(--card);color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:14px;min-width:0}
+.form h3{font-family:var(--display);font-size:1.2rem;margin:0}
+.form p{margin:0;color:var(--muted);font-size:14.5px}
+.form label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px}
+.form textarea{min-height:104px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+
+.foot{padding-block:26px;background:var(--bg);border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.foot a{color:var(--muted);text-decoration:none;margin-right:14px}
+.foot a:hover{color:var(--ink)}
+
+/* Floating WhatsApp */
+.fab{position:fixed;z-index:35;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 16px;border-radius:999px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 12px 28px -8px rgba(15,125,65,.7);transition:transform .2s}
+.fab:hover{transform:translateY(-3px) scale(1.03)}
+.fab svg{width:28px;height:28px;flex:none}
+@media (max-width:640px){.fab{width:58px;padding:0;justify-content:center}.fab span{display:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,168,85,.5)}100%{box-shadow:0 0 0 20px rgba(31,168,85,0)}}
+.fab::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:pulse 2.6s infinite;pointer-events:none}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(4,10,26,.9);display:flex;align-items:center;justify-content:center;padding:calc(14px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+.lb-box{width:min(980px,100%);max-height:100%;display:flex;flex-direction:column;gap:14px;align-items:center;color:#fff}
+.lb-top,.lb-bot{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lb-top h3{margin:0;font-family:var(--display);font-size:1.1rem}
+.lb-top small{display:block;color:#a9c3f5;font-size:13px}
+.lb-art{width:100%;display:grid;place-items:center;min-height:0}
+.lb-art svg{display:block;width:min(100%,calc(60vh * var(--r,1)));height:auto;border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.55);background:#fff;animation:pop .35s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.lb-btn{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.lb-btn:hover{background:rgba(255,255,255,.2)}
+.lb-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.lb-nav{display:flex;align-items:center;gap:10px;font-size:14px;color:#c6d8fb}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#beranda" aria-label="Luthfi Desain Store, ke beranda"><span class="mark" aria-hidden="true">L</span><span>LUTHFI DESAIN STORE</span></a>
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="hdr-right">
+      <a class="btn btn-primary btn-sm hdr-cta" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan jasa desain." target="_blank" rel="noopener">Pesan Sekarang</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rise"><i></i>Jasa Desain Grafis</span>
+      <h1 class="rise d1">Solusi Kreatif untuk Semua Kebutuhan <span>Desain Grafis</span> Anda!</h1>
+      <p class="lead rise d2">Luthfi Desain Store menyediakan berbagai layanan desain grafis kreatif dan profesional untuk membantu kebutuhan personal, bisnis, promosi, maupun branding Anda.</p>
+      <div class="cta-row rise d3">
+        <a class="btn btn-primary" href="#layanan">Lihat Layanan</a>
+        <a class="btn btn-ghost" href="#kontak">Hubungi Kami</a>
+        <a class="btn btn-wa" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan jasa desain." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 00-8.1 14.4L2.7 21.5l4.7-1.2A9.5 9.5 0 1012 2.5zm4.9 13.3c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-3-1.2-4.9-4.2-5.1-4.4-.1-.2-1.2-1.600-1.200-3 0-1.400.7-2.100 1-2.400.3-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .6l-.4.600c-.2.200-.3.400-.1.700.7 1.100 1.500 1.900 2.700 2.500.3.200.5.100.7-.1l.7-.9c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.5.400.1.300.1.900-.1 1.400z"/></svg>Pesan Sekarang</a>
+      </div>
+      <ul class="facts rise d4">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.500"/></svg>Untuk personal dan bisnis</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.500"/></svg>Pesan langsung lewat WhatsApp</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.500"/></svg>Hasil rapi dan siap pakai</li>
+      </ul>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="c c1" id="h1"></div>
+      <div class="c c2" id="h2"></div>
+      <div class="c c3" id="h3"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="layanan">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Services</span>
+      <h2>Layanan Desain Grafis</h2>
+      <p>Pilih jenis desain yang Anda butuhkan. Setiap layanan dikerjakan sesuai tujuan, ukuran, dan karakter usaha Anda.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></div>
+        <h3>Desain Poster</h3>
+        <p>Desain poster kreatif untuk promosi, acara, dan kebutuhan lainnya.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain poster." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="10" rx="2"/><path d="M6 15v5M18 15v5M6 10h8"/></svg></div>
+        <h3>Desain Banner</h3>
+        <p>Banner menarik untuk promosi bisnis, produk, dan kegiatan.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain banner." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2.500"/><circle cx="12" cy="9" r="2.500"/><path d="M8 17c.8-2.200 2.200-3.200 4-3.200s3.200 1 4 3.200"/></svg></div>
+        <h3>Desain ID Card</h3>
+        <p>Desain kartu identitas yang profesional dan menarik.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain ID card." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Desain Logo</h3>
+        <p>Pembuatan logo kreatif untuk identitas dan branding bisnis.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain logo." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 011 1v9l-6 6H5a1 1 0 01-1-1V5a1 1 0 011-1z"/><path d="M14 20v-5a1 1 0 011-1h5"/></svg></div>
+        <h3>Desain Stiker</h3>
+        <p>Desain stiker unik dan menarik sesuai kebutuhan.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain stiker." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12l9-9h8a1 1 0 011 1v8l-9 9z"/><circle cx="16" cy="8" r="1.500"/></svg></div>
+        <h3>Desain Label</h3>
+        <p>Desain label produk yang profesional dan estetik.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain label produk." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9.500v5l4.500-2.500z"/></svg></div>
+        <h3>Desain Thumbnail</h3>
+        <p>Thumbnail YouTube dan media sosial yang menarik perhatian.</p>
+        <a class="more" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin memesan desain thumbnail." target="_blank" rel="noopener">Pesan layanan ini</a>
+      </article>
+      <article class="svc cta">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg></div>
+        <h3>Butuh desain lainnya?</h3>
+        <p>Ceritakan ide Anda. Kita diskusikan dulu agar hasilnya tepat sasaran.</p>
+        <a class="btn btn-light btn-sm" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin konsultasi kebutuhan desain." target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="portofolio">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Portfolio</span>
+      <h2>Hasil Karya Desain</h2>
+      <p>Pilih kategori untuk menyaring karya. Klik gambar untuk melihat ukuran lebih besar.</p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter kategori portofolio"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="masonry" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec about" id="tentang">
+  <div class="wrap about-grid">
+    <div>
+      <span class="kicker">About Us</span>
+      <h2>Tentang Luthfi Desain Store</h2>
+      <p>Luthfi Desain Store adalah penyedia jasa desain grafis yang melayani beragam kebutuhan desain kreatif, mulai dari poster, banner, logo, ID card, stiker, label, sampai thumbnail.</p>
+      <p>Kami mengutamakan kreativitas, kualitas desain, dan pelayanan yang baik, supaya setiap pelanggan mendapat hasil yang sesuai harapan dan merasa puas.</p>
+      <div class="vals">
+        <div class="val"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.500 10.900c.6.500 1 1.200 1 2.100h5c0-.9.400-1.600 1-2.100A6 6 0 0012 3z"/></svg></div><h3>Kreativitas</h3><p>Ide segar yang disesuaikan dengan karakter Anda.</p></div>
+        <div class="val"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.600 5.500 6 .8-4.400 4.200 1.100 6-5.300-2.900-5.300 2.900 1.100-6L3.400 9.300l6-.8z"/></svg></div><h3>Kualitas Desain</h3><p>Tata letak, warna, dan detail dikerjakan teliti.</p></div>
+        <div class="val"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Pelayanan Baik</h3><p>Komunikasi jelas dan ramah selama pengerjaan.</p></div>
+        <div class="val"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.300-7-10a4 4 0 017-2.600A4 4 0 0119 10c0 5.700-7 10-7 10z"/></svg></div><h3>Kepuasan Pelanggan</h3><p>Hasil akhir disesuaikan sampai sesuai kebutuhan.</p></div>
+      </div>
+    </div>
+    <div class="order">
+      <h3>Cara Memesan</h3>
+      <p>Empat langkah singkat, semuanya lewat WhatsApp.</p>
+      <ol class="steps">
+        <li><div><b>Hubungi kami</b><span>Kirim pesan ke WhatsApp Luthfi Desain Store.</span></div></li>
+        <li><div><b>Ceritakan kebutuhan</b><span>Sebutkan jenis desain, ukuran, teks, warna, dan referensi yang Anda suka.</span></div></li>
+        <li><div><b>Desain dikerjakan</b><span>Hasil desain dikirim untuk Anda cek dan beri masukan.</span></div></li>
+        <li><div><b>Terima file final</b><span>Setelah Anda setuju, file akhir dikirim siap digunakan.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="kontak">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Contact Us</span>
+      <h2>Hubungi dan Pesan Desain Anda</h2>
+      <p>Tanya layanan atau langsung pesan. Isi form singkat di samping, lalu kirim ke WhatsApp.</p>
+    </div>
+    <div class="c-grid">
+      <div class="c-card">
+        <div class="c-row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><div><small>Nama bisnis</small><b>Luthfi Desain Store</b></div></div>
+        <div class="c-row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div><div><small>WhatsApp</small><b id="num">+62 831-1652-9166</b></div></div>
+        <div class="c-row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.500c0-.3.200-.5.500-.5z"/></svg></div><div><small>Facebook</small><b><a href="https://www.facebook.com/search/top?q=Luthfi%20Desain%20Store" target="_blank" rel="noopener">Luthfi Desain Store</a></b></div></div>
+        <div class="c-actions">
+          <a class="btn btn-wa" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin bertanya tentang layanan desain." target="_blank" rel="noopener">Chat WhatsApp</a>
+          <button class="btn btn-line" id="copy" type="button">Salin nomor</button>
+        </div>
+      </div>
+      <form class="form" id="orderForm" autocomplete="off">
+        <h3>Form Pemesanan Cepat</h3>
+        <p>Isi data berikut, pesan akan otomatis tersusun di WhatsApp.</p>
+        <div><label for="f-nama">Nama Anda</label><input id="f-nama" type="text" placeholder="Contoh: Andi"></div>
+        <div><label for="f-layanan">Jenis desain</label>
+          <select id="f-layanan">
+            <option>desain poster</option><option>desain banner</option><option>desain ID card</option><option>desain logo</option><option>desain stiker</option><option>desain label</option><option>desain thumbnail</option><option>desain lainnya</option>
+          </select></div>
+        <div><label for="f-detail">Detail kebutuhan</label><textarea id="f-detail" placeholder="Ukuran, teks yang dipakai, warna, atau referensi"></textarea></div>
+        <a class="btn btn-wa" id="send" href="https://wa.me/6283116529166" target="_blank" rel="noopener">Kirim lewat WhatsApp</a>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>&copy; 2026 Luthfi Desain Store. Semua hak dilindungi.</span>
+    <span><a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#kontak">Kontak</a></span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/6283116529166" data-wa="Halo Luthfi Desain Store, saya ingin bertanya tentang jasa desain." target="_blank" rel="noopener" aria-label="Chat WhatsApp Luthfi Desain Store">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.500a9.500 9.500 0 00-8.100 14.400L2.700 21.500l4.700-1.200A9.500 9.500 0 1012 2.500zm4.900 13.300c-.2.600-1.200 1.100-1.700 1.200-.4.100-1 .1-1.600-.1-3-1.200-4.900-4.200-5.100-4.400-.1-.2-1.200-1.600-1.200-3 0-1.400.7-2.100 1-2.400.3-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .6l-.4.600c-.2.200-.3.400-.1.700.7 1.100 1.500 1.900 2.700 2.500.3.200.5.100.7-.1l.7-.9c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.5.400.1.300.1.900-.1 1.400z"/></svg>
+  <span>Chat WhatsApp</span>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Pratinjau karya" hidden>
+  <div class="lb-box">
+    <div class="lb-top">
+      <div><h3 id="lbTitle"></h3><small id="lbCat"></small></div>
+      <button class="lb-btn" id="lbClose" type="button" aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="lb-art" id="lbArt"></div>
+    <div class="lb-bot">
+      <div class="lb-nav">
+        <button class="lb-btn" id="lbPrev" type="button" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span id="lbCount"></span>
+        <button class="lb-btn" id="lbNext" type="button" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <a class="btn btn-wa btn-sm" id="lbWa" href="https://wa.me/6283116529166" target="_blank" rel="noopener">Pesan desain serupa</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WA='6283116529166';
+  function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m);}
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'));});
+
+  /* ---------- Sample artwork (SVG) ---------- */
+  var uid=0;
+  function T(x,y,s,txt,o){o=o||{};return '<text x="'+x+'" y="'+y+'" font-size="'+s+'" font-weight="'+(o.w||800)+'" fill="'+(o.f||'#fff')+'" text-anchor="'+(o.a||'start')+'" letter-spacing="'+(o.ls||0)+'" opacity="'+(o.op||1)+'" font-family="Sora,Plus Jakarta Sans,sans-serif">'+txt+'</text>';}
+  function S(w,h,fn){var g='g'+(++uid);return {w:w,h:h,html:'<svg viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'+fn(g)+'</svg>'};}
+  function grad(g,a,b,x2,y2){return '<defs><linearGradient id="'+g+'" x1="0" y1="0" x2="'+(x2===undefined?1:x2)+'" y2="'+(y2===undefined?1:y2)+'"><stop offset="0" stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient></defs>';}
+
+  var art={
+    poster1:function(){return S(600,800,function(g){return grad(g,'#2b7bff','#0a2a6b')+
+      '<rect width="600" height="800" fill="url(#'+g+')"/>'+
+      '<circle cx="450" cy="210" r="170" fill="#fff" opacity=".1"/><circle cx="450" cy="210" r="105" fill="#fff" opacity=".16"/><circle cx="450" cy="210" r="42" fill="#ffd34d"/>'+
+      '<path d="M0 580Q150 500 300 580T600 580V800H0Z" fill="#071d4d" opacity=".55"/><path d="M0 660Q150 590 300 660T600 660V800H0Z" fill="#071d4d" opacity=".85"/>'+
+      T(48,300,22,'LIVE CONCERT',{ls:6,op:.85})+T(48,380,68,'FESTIVAL')+T(48,448,68,'MUSIK')+T(48,516,68,'NUSANTARA',{f:'#ffd34d'})+
+      T(48,722,26,'20 DESEMBER 2026',{ls:2})+T(48,758,19,'Lapangan Kota • Mulai 16.00 WIB',{w:600,op:.85});});},
+    poster2:function(){return S(600,800,function(g){return '<rect width="600" height="800" fill="#0a2a6b"/><circle cx="300" cy="300" r="215" fill="#1a6bff"/><circle cx="300" cy="300" r="165" fill="#fff" opacity=".12"/>'+
+      '<path d="M205 262H395V320A95 95 0 0 1 205 320Z" fill="#fff"/><path d="M395 288h26a28 28 0 010 56h-32" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/><ellipse cx="300" cy="432" rx="135" ry="17" fill="#ffd34d"/>'+
+      '<path d="M258 238c-18-26 18-40 0-66M303 238c-18-26 18-40 0-66M348 238c-18-26 18-40 0-66" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/>'+
+      T(300,562,24,'GRAND OPENING',{a:'middle',ls:8,f:'#ffd34d'})+T(300,642,74,'Kopi Senja',{a:'middle'})+T(300,694,22,'Sabtu, 12 Desember • 08.00 WIB',{a:'middle',w:600,op:.9})+
+      '<rect x="150" y="722" width="300" height="46" rx="23" fill="#ffd34d"/>'+T(300,753,18,'Diskon 30% hari pertama',{a:'middle',f:'#0a2a6b',w:700});});},
+    banner1:function(){return S(1200,500,function(g){return grad(g,'#1a6bff','#0a2a6b')+'<rect width="1200" height="500" fill="url(#'+g+')"/>'+
+      '<circle cx="930" cy="250" r="230" fill="#fff" opacity=".08"/><circle cx="930" cy="250" r="160" fill="#fff" opacity=".1"/>'+
+      T(70,130,26,'PROMO AKHIR TAHUN',{ls:6,f:'#ffd34d'})+T(70,250,110,'DISKON')+T(70,360,110,'50%',{f:'#ffd34d'})+
+      '<rect x="70" y="402" width="270" height="56" rx="28" fill="#fff"/>'+T(205,438,21,'Belanja Sekarang',{a:'middle',f:'#0a2a6b',w:700})+
+      '<g transform="rotate(12 930 250)"><rect x="820" y="120" width="220" height="250" rx="26" fill="#fff"/><circle cx="930" cy="158" r="14" fill="#1a6bff"/>'+T(930,262,66,'SALE',{a:'middle',f:'#1a6bff'})+T(930,312,22,'hemat besar',{a:'middle',f:'#4b5d80',w:600})+'</g>';});},
+    banner2:function(){return S(1200,500,function(g){return '<rect width="1200" height="500" fill="#eaf2ff"/><path d="M760 0H1200V500H640Z" fill="#0a2a6b"/>'+
+      '<rect x="800" y="310" width="54" height="130" rx="8" fill="#5aa0ff"/><rect x="880" y="260" width="54" height="180" rx="8" fill="#1a6bff"/><rect x="960" y="200" width="54" height="240" rx="8" fill="#5aa0ff"/><rect x="1040" y="130" width="54" height="310" rx="8" fill="#ffd34d"/>'+
+      '<path d="M790 250L900 190L990 130L1100 70" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>'+
+      T(70,115,24,'SEMINAR UMKM',{f:'#1a6bff',ls:5})+T(70,210,84,'Digital',{f:'#0a2a6b'})+T(70,298,84,'Marketing',{f:'#0a2a6b'})+T(70,352,27,'Strategi konten untuk usaha kecil',{f:'#33466e',w:600})+
+      '<rect x="70" y="392" width="430" height="52" rx="26" fill="#1a6bff"/>'+T(285,427,21,'Sabtu, 19 Des 2026 • Aula Kota',{a:'middle',w:700});});},
+    logo1:function(){return S(600,600,function(g){return '<rect width="600" height="600" fill="#f6f9ff"/><path d="M300 100l115 66v132l-115 66-115-66V166z" fill="#0a2a6b"/>'+
+      T(300,272,120,'K',{a:'middle'})+'<circle cx="372" cy="176" r="11" fill="#ffd34d"/>'+
+      T(300,448,60,'KOPI SENJA',{a:'middle',f:'#0a2a6b',ls:4})+T(300,494,19,'SEDUH HANGAT SETIAP SORE',{a:'middle',f:'#4b5d80',w:600,ls:4});});},
+    logo2:function(){return S(600,600,function(g){return '<rect width="600" height="600" fill="#f2fbf5"/><g transform="translate(300 230)"><path d="M-82 72C-104-30-30-98 88-98 98 20 32 88-82 72Z" fill="#1f9d55"/><path d="M-82 72C-32 24 10-18 56-62" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>'+
+      T(300,430,64,'Fresh Garden',{a:'middle',f:'#14532d'})+T(300,476,19,'ORGANIC VEGETABLE STORE',{a:'middle',f:'#3f6b50',w:600,ls:4});});},
+    id1:function(){return S(540,860,function(g){var bars='';for(var i=0;i<33;i++){bars+='<rect x="'+(70+i*12)+'" y="716" width="'+(i%3?5:8)+'" height="72" fill="#0a2a6b"/>';}
+      return grad(g,'#1a6bff','#0a2a6b')+'<rect width="540" height="860" fill="#f6f9ff"/><path d="M0 0H540V250Q270 330 0 250Z" fill="url(#'+g+')"/>'+
+      T(270,92,32,'PT MAJU BERSAMA',{a:'middle'})+T(270,132,17,'EMPLOYEE ID CARD',{a:'middle',ls:6,op:.85,w:600})+
+      '<circle cx="270" cy="296" r="112" fill="#fff"/><circle cx="270" cy="296" r="100" fill="#d6e4ff"/><circle cx="270" cy="268" r="34" fill="#7ea6ee"/><path d="M198 382a72 66 0 01144 0z" fill="#7ea6ee"/>'+
+      T(270,490,42,'RINA PRATAMA',{a:'middle',f:'#0a2a6b'})+T(270,534,23,'Staf Pemasaran',{a:'middle',f:'#1a6bff',w:700})+
+      T(70,608,20,'ID',{f:'#4b5d80',w:600})+T(470,608,20,'2026-0142',{a:'end',f:'#0a2a6b',w:700})+'<line x1="70" y1="628" x2="470" y2="628" stroke="#d9e4f8" stroke-width="2"/>'+
+      T(70,666,20,'Berlaku',{f:'#4b5d80',w:600})+T(470,666,20,'s.d. Des 2027',{a:'end',f:'#0a2a6b',w:700})+bars+'<rect y="828" width="540" height="32" fill="#1a6bff"/>';});},
+    id2:function(){return S(540,860,function(g){var bars='';for(var i=0;i<33;i++){bars+='<rect x="'+(70+i*12)+'" y="716" width="'+(i%3?5:8)+'" height="72" fill="#0a2a6b"/>';}
+      return '<rect width="540" height="860" fill="#ffffff"/><rect width="540" height="230" fill="#0a2a6b"/><path d="M0 230Q135 190 270 230T540 230V250Q405 210 270 250T0 250Z" fill="#ffd34d"/>'+
+      T(270,80,30,'SMK NUSA BANGSA',{a:'middle'})+T(270,116,16,'KARTU PELAJAR',{a:'middle',ls:7,f:'#ffd34d',w:700})+
+      '<rect x="165" y="150" width="210" height="250" rx="24" fill="#d6e4ff" stroke="#fff" stroke-width="10"/><circle cx="270" cy="250" r="40" fill="#7ea6ee"/><path d="M190 392a80 70 0 01160 0z" fill="#7ea6ee"/>'+
+      T(270,470,44,'DIMAS ADITYA',{a:'middle',f:'#0a2a6b'})+T(270,512,23,'Kelas XI DKV',{a:'middle',f:'#1a6bff',w:700})+
+      T(70,578,20,'NIS',{f:'#4b5d80',w:600})+T(470,578,20,'24.0187',{a:'end',f:'#0a2a6b',w:700})+'<line x1="70" y1="598" x2="470" y2="598" stroke="#d9e4f8" stroke-width="2"/>'+
+      T(70,640,20,'Tahun Ajaran',{f:'#4b5d80',w:600})+T(470,640,20,'2026/2027',{a:'end',f:'#0a2a6b',w:700})+bars+'<rect y="828" width="540" height="32" fill="#ffd34d"/>';});},
+    sticker1:function(){return S(600,600,function(g){return '<circle cx="300" cy="300" r="285" fill="#fff"/><circle cx="300" cy="300" r="262" fill="#e8402a"/><circle cx="300" cy="300" r="236" fill="none" stroke="#ffd34d" stroke-width="6" stroke-dasharray="2 15" stroke-linecap="round"/>'+
+      '<path d="M300 130C340 200 400 220 390 300C382 360 340 390 300 390C250 390 215 350 220 300C225 260 255 250 262 215C285 235 290 180 300 130Z" fill="#ffd34d" transform="translate(300 235) scale(.62) translate(-300 -260)"/>'+
+      '<path d="M300 130C340 200 400 220 390 300C382 360 340 390 300 390C250 390 215 350 220 300C225 260 255 250 262 215C285 235 290 180 300 130Z" fill="#ff8a1f" transform="translate(300 262) scale(.3) translate(-300 -290)"/>'+
+      T(300,448,88,'PEDAS',{a:'middle'})+T(300,518,54,'MANTAP',{a:'middle',f:'#ffd34d',ls:4});});},
+    sticker2:function(){return S(600,600,function(g){return '<g transform="rotate(-6 300 300)"><rect x="40" y="40" width="520" height="520" rx="96" fill="#fff"/><rect x="62" y="62" width="476" height="476" rx="76" fill="#1a6bff"/>'+
+      '<path d="M300 120l14 36 38 3-29 25 9 37-32-21-32 21 9-37-29-25 38-3z" fill="#ffd34d"/>'+
+      T(300,300,104,'STAY',{a:'middle'})+T(300,396,76,'CREATIVE',{a:'middle',f:'#ffd34d'})+T(300,468,21,'DESAIN • IDE • KARYA',{a:'middle',ls:4,w:600,op:.9})+'</g>';});},
+    label1:function(){return S(700,420,function(g){return '<rect width="700" height="420" fill="#eef4ff"/><rect x="30" y="30" width="640" height="360" rx="34" fill="#f6b73c"/>'+
+      '<path d="M580 56l30 17v34l-30 17-30-17V73z" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/><path d="M630 98l24 14v28l-24 14-24-14v-28z" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>'+
+      '<path d="M570 160c28 38 50 64 50 92a50 50 0 01-100 0c0-28 22-54 50-92z" fill="#fff" opacity=".92"/>'+
+      T(60,122,21,'100% ALAMI',{f:'#7a4a00',ls:5,w:700})+T(60,206,64,'MADU HUTAN',{f:'#4a2a00'})+T(60,274,64,'MURNI',{f:'#4a2a00'})+
+      '<rect x="60" y="312" width="180" height="46" rx="23" fill="#4a2a00"/>'+T(150,342,19,'Netto 250 ml',{a:'middle',f:'#ffe7a6',w:700});});},
+    label2:function(){return S(700,420,function(g){return '<rect width="700" height="420" fill="#eef4ff"/><rect x="30" y="30" width="640" height="360" rx="34" fill="#c1272d"/><circle cx="535" cy="210" r="128" fill="#ffe8c7"/>'+
+      '<g transform="rotate(35 535 212)"><rect x="445" y="190" width="180" height="44" rx="22" fill="#c1272d"/><rect x="617" y="193" width="24" height="14" rx="5" fill="#2f8f46"/></g>'+
+      T(60,122,21,'RACIK RUMAHAN',{f:'#ffd9a8',ls:5,w:700})+T(60,206,70,'Sambal')+T(60,278,70,'Bu Rina',{f:'#ffe8c7'})+
+      '<rect x="60" y="314" width="300" height="46" rx="23" fill="#fff"/>'+T(210,344,19,'Pedas 3 • Netto 180 g',{a:'middle',f:'#c1272d',w:700});});},
+    thumb1:function(){return S(1280,720,function(g){return grad(g,'#1a6bff','#0a2a6b')+'<rect width="1280" height="720" fill="url(#'+g+')"/>'+
+      '<circle cx="1030" cy="360" r="260" fill="#ffd34d"/><circle cx="1030" cy="360" r="196" fill="#fff" opacity=".28"/><circle cx="1030" cy="360" r="92" fill="#fff"/><path d="M1006 312V408L1088 360Z" fill="#1a6bff"/>'+
+      '<rect x="70" y="86" width="276" height="72" rx="14" fill="#ffd34d"/>'+T(208,138,40,'TUTORIAL',{a:'middle',f:'#0a2a6b'})+
+      T(70,330,150,'DESAIN')+T(70,478,150,'POSTER',{f:'#ffd34d'})+T(70,580,54,'UNTUK PEMULA',{w:700});});},
+    thumb2:function(){return S(1280,720,function(g){return '<rect width="1280" height="720" fill="#0a2a6b"/><circle cx="1010" cy="380" r="300" fill="#1a6bff" opacity=".55"/>'+
+      '<path d="M1010 110L1210 360H1090V620H930V360H810Z" fill="#ffd34d"/>'+
+      T(70,170,60,'CARA CEPAT',{f:'#8fb8ff',ls:3})+T(70,336,170,'NAIK')+T(70,488,100,'SUBSCRIBER',{f:'#ffd34d'})+T(70,596,48,'Tanpa ribet, langsung paham',{w:600,op:.92});});}
+  };
+
+  var PORT=[
+    {c:'Poster',t:'Festival Musik Nusantara',a:art.poster1},
+    {c:'Banner',t:'Promo Akhir Tahun',a:art.banner1},
+    {c:'Logo',t:'Logo Kopi Senja',a:art.logo1},
+    {c:'Thumbnail',t:'Tutorial Desain Poster',a:art.thumb1},
+    {c:'ID Card',t:'ID Card Karyawan',a:art.id1},
+    {c:'Stiker',t:'Stiker Pedas Mantap',a:art.sticker1},
+    {c:'Poster',t:'Grand Opening Kopi Senja',a:art.poster2},
+    {c:'Label',t:'Label Madu Hutan',a:art.label1},
+    {c:'Banner',t:'Seminar Digital Marketing',a:art.banner2},
+    {c:'Logo',t:'Logo Fresh Garden',a:art.logo2},
+    {c:'Stiker',t:'Stiker Stay Creative',a:art.sticker2},
+    {c:'ID Card',t:'Kartu Pelajar SMK',a:art.id2},
+    {c:'Label',t:'Label Sambal Bu Rina',a:art.label2},
+    {c:'Thumbnail',t:'Cara Cepat Naik Subscriber',a:art.thumb2}
+  ];
+  var CATS=['Semua','Poster','Banner','Logo','ID Card','Stiker','Label','Thumbnail'];
+
+  /* Hero collage */
+  document.getElementById('h1').innerHTML=art.poster1().html;
+  document.getElementById('h2').innerHTML=art.logo1().html;
+  document.getElementById('h3').innerHTML=art.thumb1().html;
+
+  /* Portfolio grid */
+  var grid=document.getElementById('grid'),chips=document.getElementById('chips'),countEl=document.getElementById('count');
+  var cur='Semua';
+  PORT.forEach(function(p){
+    var o=p.a();
+    var b=document.createElement('button');
+    b.type='button';b.className='item';
+    b.setAttribute('aria-label','Lihat '+p.t+' ('+p.c+') lebih besar');
+    b.innerHTML='<span class="art" style="aspect-ratio:'+o.w+' / '+o.h+'">'+o.html+'</span><span class="cap"><b>'+p.t+'</b><span class="tag">'+p.c+'</span></span>';
+    b.addEventListener('click',function(){openLb(p);});
+    grid.appendChild(b);p.el=b;
+  });
+  CATS.forEach(function(c){
+    var b=document.createElement('button');
+    b.type='button';b.className='chip';b.textContent=c;b.setAttribute('aria-pressed',c===cur?'true':'false');
+    b.addEventListener('click',function(){
+      cur=c;
+      chips.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      applyFilter();
+    });
+    chips.appendChild(b);
+  });
+  function applyFilter(){
+    var n=0;
+    PORT.forEach(function(p){var show=cur==='Semua'||p.c===cur;p.el.hidden=!show;if(show)n++;});
+    countEl.textContent='Menampilkan '+n+' karya'+(cur==='Semua'?'':' kategori '+cur);
+  }
+  applyFilter();
+
+  /* Lightbox */
+  var lb=document.getElementById('lb'),lbArt=document.getElementById('lbArt'),lbTitle=document.getElementById('lbTitle'),lbCat=document.getElementById('lbCat'),lbCount=document.getElementById('lbCount'),lbWa=document.getElementById('lbWa'),lbClose=document.getElementById('lbClose');
+  var vis=[],idx=0,lastFocus=null;
+  function showLb(){
+    var p=vis[idx],o=p.a();
+    lbArt.innerHTML=o.html;lbArt.style.setProperty('--r',String(o.w/o.h));
+    lbTitle.textContent=p.t;lbCat.textContent='Kategori: '+p.c;
+    lbCount.textContent=(idx+1)+' / '+vis.length;
+    lbWa.href=wa('Halo Luthfi Desain Store, saya tertarik dengan desain '+p.c.toLowerCase()+' seperti "'+p.t+'". Bisa dibuatkan yang serupa?');
+  }
+  function openLb(p){
+    vis=PORT.filter(function(x){return !x.el.hidden;});
+    idx=Math.max(0,vis.indexOf(p));
+    lastFocus=document.activeElement;
+    showLb();lb.hidden=false;document.body.style.overflow='hidden';lbClose.focus();
+  }
+  function closeLb(){lb.hidden=true;document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+  function step(d){idx=(idx+d+vis.length)%vis.length;showLb();}
+  document.getElementById('lbPrev').addEventListener('click',function(){step(-1);});
+  document.getElementById('lbNext').addEventListener('click',function(){step(1);});
+  lbClose.addEventListener('click',closeLb);
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')closeLb();
+    else if(e.key==='ArrowLeft')step(-1);
+    else if(e.key==='ArrowRight')step(1);
+    else if(e.key==='Tab'){
+      var f=lb.querySelectorAll('button,a[href]');
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+
+  /* Mobile menu */
+  var nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');});});
+
+  /* Order form -> WhatsApp */
+  var fn=document.getElementById('f-nama'),fs=document.getElementById('f-layanan'),fd=document.getElementById('f-detail'),send=document.getElementById('send');
+  function upd(){
+    var n=fn.value.trim(),d=fd.value.trim();
+    var parts=['Halo Luthfi Desain Store,'];
+    if(n)parts.push('Nama saya '+n+'.');
+    parts.push('Saya ingin memesan '+fs.value+'.');
+    if(d)parts.push('Detail kebutuhan: '+d);
+    send.href=wa(parts.join(' '));
+  }
+  [fn,fs,fd].forEach(function(el){el.addEventListener('input',upd);el.addEventListener('change',upd);});
+  document.getElementById('orderForm').addEventListener('submit',function(e){e.preventDefault();});
+  upd();
+
+  /* Copy number */
+  var copy=document.getElementById('copy'),numEl=document.getElementById('num');
+  copy.addEventListener('click',function(){
+    function done(t){copy.textContent=t;setTimeout(function(){copy.textContent='Salin nomor';},2200);}
+    try{
+      navigator.clipboard.writeText('+62 831-1652-9166').then(function(){done('Nomor tersalin');},function(){sel();});
+    }catch(err){sel();}
+    function sel(){var r=document.createRange();r.selectNodeContents(numEl);var s=window.getSelection();s.removeAllRanges();s.addRange(r);done('Nomor terpilih, salin manual');}
+  });
+})();
+</script>
+
+</body></html>
